@@ -1,4 +1,4 @@
-# 🎉 SilbenSpaß
+# SilbenSpaß
 
 Ein fröhliches Partyspiel für Handy und Browser – ganz ohne Installation.
 

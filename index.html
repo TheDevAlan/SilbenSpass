@@ -30,7 +30,6 @@
       var(--bg); }
   h1 { margin:8px 0 0; font-size:clamp(30px,10vw,48px); font-weight:900; letter-spacing:.01em; line-height:1.05; text-align:center; }
   h1 .s { color:var(--coral); } h1 .p { color:var(--violet); }
-  h1 .w { display:inline-block; animation:wiggle 2.6s ease-in-out infinite; transform-origin:50% 80%; }
   .tag { margin:-6px 0 0; color:var(--muted); font-size:15px; font-weight:600; }
   #go { width:100%; flex:1 1 auto; min-height:140px; max-height:34vh; border-radius:32px; color:#fff;
     background:linear-gradient(160deg,#ff9a5a,var(--coral) 45%,var(--pink)); font-size:clamp(32px,10vw,52px); font-weight:900;
@@ -61,7 +60,6 @@
   .pulse { position:absolute; inset:0; pointer-events:none; opacity:0; background:radial-gradient(circle,rgba(255,111,97,.16),transparent 65%); animation:beat 1s infinite; }
   @keyframes beat { 0%,100%{opacity:0} 50%{opacity:1} }
   @keyframes bob { 0%,100%{transform:translateY(0) rotate(-1deg)} 50%{transform:translateY(-8px) rotate(1deg)} }
-  @keyframes wiggle { 0%,100%{transform:rotate(0)} 10%{transform:rotate(-12deg)} 20%{transform:rotate(10deg)} 30%{transform:rotate(0)} }
 
   /* Bumm */
   #boom { justify-content:center; gap:5vh; background:linear-gradient(160deg,#ff9a5a,var(--coral) 45%,var(--pink)); overflow:hidden; }
@@ -89,7 +87,7 @@
 <body>
 
 <div id="start" class="screen active">
-  <h1><span class="w">🎉</span> <span class="s">Silben</span><span class="p">Spaß</span></h1>
+  <h1><span class="s">Silben</span><span class="p">Spaß</span></h1>
   <p class="tag">Wort finden, Handy weitergeben!</p>
   <button id="go">Runde starten</button>
   <div class="settings">
