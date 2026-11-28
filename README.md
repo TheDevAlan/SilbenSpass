@@ -2,6 +2,12 @@
 
 Ein fröhliches Partyspiel für Handy und Browser – ganz ohne Installation.
 
+### 👉 [Jetzt spielen: thedevalan.github.io/SilbenSpass](https://thedevalan.github.io/SilbenSpass/)
+
+Einfach den Link auf dem Handy öffnen. Wer möchte, kann das Spiel als App installieren:
+- **Android (Chrome):** Menü ⋮ → „App installieren“
+- **iPhone (Safari):** Teilen-Symbol → „Zum Home-Bildschirm“
+
 ## So wird gespielt
 
 1. **Runde starten** – die App zeigt eine Silbe (z. B. `SCH`) und wo sie im Wort stehen soll: *am Anfang*, *am Ende* oder *irgendwo im Wort*.
