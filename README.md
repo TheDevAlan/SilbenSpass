@@ -4,6 +4,8 @@ Ein fröhliches Partyspiel für Handy und Browser – ganz ohne Installation.
 
 ### 👉 [Jetzt spielen: thedevalan.github.io/SilbenSpass](https://thedevalan.github.io/SilbenSpass/)
 
+![SilbenSpaß – Startseite, Spielrunde und BUMM-Screen](docs/screenshot.png)
+
 Einfach den Link auf dem Handy öffnen. Wer möchte, kann das Spiel als App installieren:
 - **Android (Chrome):** Menü ⋮ → „App installieren“
 - **iPhone (Safari):** Teilen-Symbol → „Zum Home-Bildschirm“
